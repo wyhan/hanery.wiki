@@ -14,6 +14,10 @@ Bid（売）100.000 だったとします。
 
 Bid（売注文）100.000を注文すれば、100.000円で売りが約定します。
 
+
+
+
 ここで許容スリップを「3」とした場合、
 Bid（売注文）100.000を注文したと同時にBid（売注文）のレートが99.998に変動した時、許容範囲の3pipsの変動なので99.998円で売りが約定しますが、99.996まで変動した時は不成立となり、約定しません。
 ![sell](https://hirose-fx.co.jp/category/order/images/08_00_2.gif)
+![day](https://www.shinseibank.com/info/imgs/news190320_fx/img_web.png)
