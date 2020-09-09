@@ -15,6 +15,10 @@ Bid（売）100.000 だったとします。
 Bid（売注文）100.000を注文すれば、100.000円で売りが約定します。
 
 
+有効期限は、
+本日中、今週中、無期限などがある
+
+
 ![day](![day](https://www.shinseibank.com/info/imgs/news190320_fx/img_web.png))
 
 
