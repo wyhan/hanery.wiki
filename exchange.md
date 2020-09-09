@@ -15,6 +15,9 @@ Bid（売）100.000 だったとします。
 Bid（売注文）100.000を注文すれば、100.000円で売りが約定します。
 
 
+![day](![day](https://www.shinseibank.com/info/imgs/news190320_fx/img_web.png))
+
+
 
 
 ここで許容スリップを「3」とした場合、
